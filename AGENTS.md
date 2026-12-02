@@ -17,6 +17,10 @@ Canonical triage roles map directly to same-name labels (`needs-triage`, `needs-
 
 This repo is single-context: read root `CONTEXT.md` and root `docs/adr/`. See `docs/agents/domain.md`.
 
+### Graph navigation
+
+Optionally use a current checkout-local Graphify graph for navigation; verify findings against source and use normal search when the graph is missing or stale. Keep a separate graph per checkout/worktree. See `/Users/chof/development/home/docs/graphify.md` for safety guidance. Existing workflow, domain, review, and verification requirements remain authoritative.
+
 ### Strategic programming
 
 For any repo change, apply the principles and follow `docs/agents/strategic-programming.md`.

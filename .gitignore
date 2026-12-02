@@ -18,6 +18,7 @@ logs/
 .tmp/
 tmp/
 .runtime/
+graphify-out/
 
 # Dependency and build outputs
 node_modules/
